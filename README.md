@@ -39,3 +39,4 @@ git push origin v1.9.0
 Сборка выполняется на GitHub Actions с JDK 17, Android SDK 35 и Gradle 8.9. Для обычной установки используется debug APK; это не подписанный production/release APK.
 
 Если сборка завершится ошибкой, открой запуск в Actions, выбери шаг **Build APK** и пришли сюда полный текст ошибки или скриншот журнала.
+Android APK build test
